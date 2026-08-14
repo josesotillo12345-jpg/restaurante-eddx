@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservas — Terra & Sal</title>
+<meta name="description" content="Reserva tu mesa en Terra & Sal en menos de un minuto: elige fecha, hora y número de comensales.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="sello" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21c-4-1-7-5-7-9 3 0 5 1 7 3 2-2 4-3 7-3 0 4-3 8-7 9Z"/><path d="M12 12V4"/><path d="M12 6c1.2-1.3 2.6-2 4-2"/></svg></span>
+      <span>Terra & Sal<small>Cocina de brasa &amp; aceite de oliva</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="menu.html">Menú</a></li>
+      <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+34910223344" class="btn btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Llamar
+      </a>
+      <a href="reservas.html" class="btn btn-primary" aria-current="page">Reservar mesa</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero" style="min-height:260px">
+    <div class="hero-media" style="background-image:url('https://images.unsplash.com/photo-1653932618064-8ff69761bf29?w=1600&q=80&auto=format&fit=crop');"></div>
+    <div class="hero-inner">
+      <span class="hero-tag">te guardamos sitio</span>
+      <h1>Reserva tu mesa</h1>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="reservas-wrap">
+
+        <div class="reservas-form">
+          <span class="eyebrow">reserva online</span>
+          <h2 style="margin-bottom:.3rem">Cuéntanos cuándo vienes</h2>
+          <p style="margin-bottom:1.8rem">Confirmamos por email o teléfono en menos de una hora.</p>
+
+          <div class="form-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+            <span>Para grupos de más de 10 personas o eventos privados, mejor <a href="contacto.html" style="text-decoration:underline">escríbenos directamente</a> o llama al 910 22 33 44.</span>
+          </div>
+
+          <form id="reserva-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre y apellidos</label>
+                <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="Ana Torres">
+                <p class="field-error">Escribe tu nombre completo.</p>
+              </div>
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="600 123 456">
+                <p class="field-error">Añade un teléfono de contacto.</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="ana@correo.com">
+              <p class="field-error">Escribe un correo electrónico válido.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <p class="field-error">Elige una fecha para tu reserva.</p>
+              </div>
+              <div class="field">
+                <label for="hora">Hora</label>
+                <select id="hora" name="hora" required>
+                  <option value="">Selecciona una hora</option>
+                  <optgroup label="Comida">
+                    <option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option>
+                  </optgroup>
+                  <optgroup label="Cena">
+                    <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option>
+                  </optgroup>
+                </select>
+                <p class="field-error">Elige una hora disponible.</p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="comensales">Número de comensales</label>
+                <select id="comensales" name="comensales" required>
+                  <option value="">Selecciona</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option>
+                  <option>5</option><option>6</option><option>7</option><option>8</option>
+                  <option>9</option><option>10</option>
+                </select>
+                <p class="field-error">Indica cuántos seréis.</p>
+              </div>
+              <div class="field">
+                <label for="ocasion">Ocasión (opcional)</label>
+                <select id="ocasion" name="ocasion">
+                  <option value="">Ninguna en particular</option>
+                  <option>Cumpleaños</option>
+                  <option>Aniversario</option>
+                  <option>Comida de trabajo</option>
+                  <option>Otra celebración</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="notas">Notas para el equipo de sala (opcional)</label>
+              <textarea id="notas" name="notas" placeholder="Alergias, silla para bebé, mesa junto a la ventana..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Confirmar solicitud de reserva</button>
+          </form>
+
+          <div class="confirmacion" id="confirmacion">
+            <span class="sello" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <h3>¡Solicitud recibida!</h3>
+            <p id="resumen-reserva">Gracias por tu reserva.</p>
+            <p style="font-size:.9rem">Te escribiremos en menos de una hora para confirmarla. Si tienes prisa, llámanos directamente.</p>
+            <a href="tel:+34910223344" class="btn btn-outline" style="margin-top:.6rem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Llamar ahora
+            </a>
+          </div>
+        </div>
+
+        <aside class="reservas-side" style="background-image:url('https://images.unsplash.com/photo-1764076327046-fe35f955cba1?w=900&q=70&auto=format&fit=crop');">
+          <span class="eyebrow" style="color:var(--gold)">antes de venir</span>
+          <h3>Buena idea saberlo</h3>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <span>Guardamos la mesa 15 minutos. Si vas a llegar más tarde, avísanos.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              <span>Turno de comida hasta las 16:00 y de cena hasta las 23:30.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>Grupos de más de 10 personas: mejor por teléfono para preparar un menú especial.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-1-7-5-7-9 3 0 5 1 7 3 2-2 4-3 7-3 0 4-3 8-7 9Z"/><path d="M12 12V4"/></svg>
+              <span>Tenemos opciones vegetarianas y sin gluten — cuéntanoslo en las notas.</span>
+            </li>
+          </ul>
+          <a href="tel:+34910223344" class="btn btn-outline-light" style="margin-top:2rem">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Prefiero llamar
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="sello" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21c-4-1-7-5-7-9 3 0 5 1 7 3 2-2 4-3 7-3 0 4-3 8-7 9Z"/><path d="M12 12V4"/></svg></span>
+          Terra &amp; Sal
+        </div>
+        <p style="max-width:30ch">Cocina mediterránea de fuego lento en el corazón de Madrid.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram de Terra y Sal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook de Terra y Sal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="eventos.html">Eventos privados</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <ul>
+          <li>Mar – Vie: 13:00–16:00</li>
+          <li>Mar – Sáb: 20:00–23:30</li>
+          <li>Domingo: 13:00–17:00</li>
+          <li>Lunes: cerrado</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+34910223344">+34 910 223 344</a></li>
+          <li><a href="mailto:hola@terraysal.es">hola@terraysal.es</a></li>
+          <li>Plaza del Olivo, 12<br>28012 Madrid</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Terra &amp; Sal. Todos los derechos reservados.</span>
+      <span>Sitio web ilustrativo — datos de contacto de ejemplo.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+34910223344" class="llamar-flotante" aria-label="Llamar al restaurante">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
